@@ -29,3 +29,5 @@ Rozložení se musí inteligentně přeskládat na zařízeních s šířkou obr
     3. Hlavní obsah
     4. Pravý postranní panel (Reklama)
     5. Patička
+ 
+<img width="609" height="907" alt="Image" src="https://github.com/user-attachments/assets/ac20b9e6-2766-4244-9cfd-544377b06922" />
