@@ -18,6 +18,8 @@ Vytvořte klasické rozložení, které se skládá z headeru, třísloupcového
 * **Pravý postranní panel (Reklama):** Nachází se pod hlavičkou vpravo a má pevnou šířku 200px.
 * **Footer** Táhne se přes celou šířku stránky úplně dole, pod panely a hlavním obsahem. Její výška se přizpůsobí obsahu.
 
+<img width="1919" height="906" alt="Image" src="https://github.com/user-attachments/assets/32cfbe85-f298-4425-a375-c3f6636b0be1" />
+
 ### Mobilní verze
 
 Rozložení se musí inteligentně přeskládat na zařízeních s šířkou obrazovky 768px a menší:
@@ -30,4 +32,4 @@ Rozložení se musí inteligentně přeskládat na zařízeních s šířkou obr
     4. Pravý postranní panel (Reklama)
     5. Patička
  
-<img width="609" height="907" alt="Image" src="https://github.com/user-attachments/assets/ac20b9e6-2766-4244-9cfd-544377b06922" />
+<img width="608" height="906" alt="Image" src="https://github.com/user-attachments/assets/5ccff47b-e36a-4886-a87f-aac7fdb018b7" />
